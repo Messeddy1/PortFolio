@@ -1,6 +1,6 @@
 import project1 from "../assets/projects/project1.png";
 import project2 from "../assets/projects/ResumePhoto/AI-Resume-Home.png";
-import project3 from "../assets/projects/project3.png";
+// import project3 from "../assets/projects/project3.png";
 import project4 from "../assets/projects/bazaar.png";
 import Project5 from "../assets/projects/LocationCars/locationHome.png";
 import project6 from "../assets/projects/projectTargetGroup.png";
@@ -78,20 +78,20 @@ export const PROJECTS = [
     github: "https://github.com/Messeddy1/weather-app",
     galleryImages: [],
   },
-  {
-    title: "Portfolio",
-    image: project3,
-    url: "#",
-    description:
-      "Portfolio personnel mettant en valeur projets et compétences avec un design interactif et moderne utilisant Framer Motion et Tailwind CSS.",
-    longDescription: `Ce portfolio personnel met en valeur des projets et des compétences avec un design interactif et moderne. 
-    Il utilise Framer Motion pour des animations et des transitions fluides, offrant une expérience utilisateur dynamique. 
-    Tailwind CSS est utilisé pour un style rapide et réactif, garantissant que le portfolio soit agréable à regarder sur 
-    tous les appareils. Le projet met en avant des réalisations clés et intègre des principes de design propres et efficaces.`,
-    technologies: ["React", "Framer Motion", "TailwindCSS", "Vite"],
-    github: "https://github.com/Messeddy1/PortFolio",
-    galleryImages: [],
-  },
+  // {
+  //   title: "Portfolio",
+  //   image: project3,
+  //   url: "#",
+  //   description:
+  //     "Portfolio personnel mettant en valeur projets et compétences avec un design interactif et moderne utilisant Framer Motion et Tailwind CSS.",
+  //   longDescription: `Ce portfolio personnel met en valeur des projets et des compétences avec un design interactif et moderne. 
+  //   Il utilise Framer Motion pour des animations et des transitions fluides, offrant une expérience utilisateur dynamique. 
+  //   Tailwind CSS est utilisé pour un style rapide et réactif, garantissant que le portfolio soit agréable à regarder sur 
+  //   tous les appareils. Le projet met en avant des réalisations clés et intègre des principes de design propres et efficaces.`,
+  //   technologies: ["React", "Framer Motion", "TailwindCSS", "Vite"],
+  //   github: "https://github.com/Messeddy1/PortFolio",
+  //   galleryImages: [],
+  // },
   {
     title: "Bazaar",
     image: project4,
