@@ -40,50 +40,44 @@ export default function App() {
 
           <div style={{ height: "1px", background: "linear-gradient(90deg, transparent, rgba(255,45,120,0.2), transparent)", margin: "0" }} />
 
-          {/* About */}
-          <section id="about" className="py-24">
-            <About />
+          <section id="mobileapp" className="py-24">
+            <MobileApp />
           </section>
 
           <div style={{ height: "1px", background: "linear-gradient(90deg, transparent, rgba(0,245,255,0.15), transparent)" }} />
 
-          {/* Technologies */}
-          <section id="technologies" className="py-24">
-            <Technologies />
+          <section id="reservationapp" className="py-24">
+            <ReservationApp />
           </section>
 
           <div style={{ height: "1px", background: "linear-gradient(90deg, transparent, rgba(255,215,0,0.15), transparent)" }} />
 
-          {/* Education */}
-          <section id="education" className="py-24">
-            <Education />
+          <section id="projects" className="py-24">
+            <Projects />
           </section>
 
           <div style={{ height: "1px", background: "linear-gradient(90deg, transparent, rgba(191,95,255,0.15), transparent)" }} />
 
-          {/* Experience */}
           <section id="experience" className="py-24">
             <Experience />
           </section>
 
           <div style={{ height: "1px", background: "linear-gradient(90deg, transparent, rgba(0,245,255,0.15), transparent)" }} />
 
-          {/* Projects */}
-          <section id="projects" className="py-24">
-            <Projects />
+          <section id="technologies" className="py-24">
+            <Technologies />
           </section>
 
           <div style={{ height: "1px", background: "linear-gradient(90deg, transparent, rgba(255,45,120,0.3), transparent)" }} />
 
-          {/* Mobile Apps — Showcase */}
-          <section id="mobileapp" className="py-24">
-            <MobileApp />
+          <section id="about" className="py-24">
+            <About />
           </section>
 
           <div style={{ height: "1px", background: "linear-gradient(90deg, transparent, rgba(0,245,255,0.2), transparent)" }} />
 
-          <section id="reservationapp" className="py-24">
-            <ReservationApp />
+          <section id="education" className="py-24">
+            <Education />
           </section>
 
           <div style={{ height: "1px", background: "linear-gradient(90deg, transparent, rgba(255,45,120,0.15), transparent)" }} />

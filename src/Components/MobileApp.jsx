@@ -715,7 +715,7 @@ export default function MobileApp() {
           className="font-orbitron text-xs tracking-widest uppercase mb-3"
           style={{ color: "#ff2d78", letterSpacing: "0.35em" }}
         >
-          ◈ 06 · モバイルアプリ
+          ◈ 01 · Application mobile
         </p>
         <h2 className="font-anime font-bold" style={{ fontSize: "clamp(2rem,5vw,3.5rem)", color: "#f0f0ff" }}>
           TMS Logistics{" "}
@@ -745,7 +745,7 @@ export default function MobileApp() {
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full font-anime font-600 text-xs sm:text-sm"
               style={{ background: "rgba(255,215,0,0.08)", border: "1px solid rgba(255,215,0,0.25)", color: "#ffd700" }}
             >
-              🏢 Built at{" "}
+              🏢 Développée chez{" "}
               <a href="https://integraltech.ma/" target="_blank" rel="noopener noreferrer" style={{ color: "#ffd700", textDecoration: "underline" }}>
                 IntegralTech
               </a>{" "}
@@ -755,7 +755,7 @@ export default function MobileApp() {
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full font-orbitron text-xs font-bold"
               style={{ background: "rgba(0,245,255,0.1)", border: "1px solid rgba(0,245,255,0.3)", color: "#00f5ff" }}
             >
-              🚀 Version 1.9.2 (Latest)
+              🚀 Version 1.9.2 (dernière)
             </span>
           </motion.div>
 

@@ -17,7 +17,7 @@ const Experience = () => {
           className="font-orbitron text-xs tracking-widest uppercase mb-3"
           style={{ color: "#bf5fff", letterSpacing: "0.35em" }}
         >
-          ◈ 04 · 経験
+          ◈ 04 · Parcours
         </p>
         <h2
           className="font-anime font-bold"

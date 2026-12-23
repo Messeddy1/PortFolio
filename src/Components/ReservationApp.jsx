@@ -215,7 +215,7 @@ export default function ReservationApp() {
       >
         <p className="font-orbitron text-xs tracking-widest uppercase mb-3"
           style={{ color: "#00f5ff", letterSpacing: "0.35em" }}>
-          ◈ 07 · 予約アプリ
+          ◈ 02 · Application mobile
         </p>
         <h2 className="font-anime font-bold" style={{ fontSize: "clamp(2rem,5vw,3.5rem)", color: "#f0f0ff" }}>
           Reservation{" "}

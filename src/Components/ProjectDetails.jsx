@@ -217,7 +217,7 @@ const ProjectDetails = ({ project, onClose }) => {
                   aria-label={`Demo — ${project.title}`}
                 >
                   <FaExternalLinkAlt size={13} />
-                  Live Demo
+                  Voir la démo
                 </a>
               )}
             </div>

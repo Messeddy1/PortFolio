@@ -17,7 +17,7 @@ const Contacts = () => {
           className="font-orbitron text-xs tracking-widest uppercase mb-3"
           style={{ color: "#ff2d78", letterSpacing: "0.35em" }}
         >
-          ◈ 07 · コンタクト
+          ◈ 08 · Contact
         </p>
         <h2
           className="font-anime font-bold"
@@ -184,7 +184,7 @@ const Contacts = () => {
           className="text-center mt-10 text-xs font-orbitron tracking-widest"
           style={{ color: "rgba(255,255,255,0.2)", letterSpacing: "0.2em" }}
         >
-          © 2025 MOHAMED ESSEDDYQY · BUILT WITH ♥ & REACT
+          © 2026 MOHAMED ESSEDDYQY · RÉALISÉ AVEC REACT
         </motion.p>
       </div>
     </div>

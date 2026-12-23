@@ -3,12 +3,12 @@ import { FaLinkedin, FaGithub } from "react-icons/fa";
 import { motion, AnimatePresence } from "framer-motion";
 
 const NAV_ITEMS = [
-  { label: "About",      id: "about"       },
-  { label: "Skills",     id: "technologies"},
-  { label: "Experience", id: "experience"  },
-  { label: "Projects",   id: "projects"    },
-  { label: "App",        id: "mobileapp"   },
-  { label: "Contact",    id: "contacts"    },
+  { label: "Apps mobiles", id: "mobileapp"    },
+  { label: "Projets",      id: "projects"     },
+  { label: "Expérience",   id: "experience"   },
+  { label: "Compétences",  id: "technologies" },
+  { label: "À propos",     id: "about"        },
+  { label: "Contact",      id: "contacts"     },
 ];
 
 const NavBar = () => {

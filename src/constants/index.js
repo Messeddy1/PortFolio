@@ -1,32 +1,32 @@
-import project1 from "../assets/projects/project1.png";
-import project2 from "../assets/projects/ResumePhoto/AI-Resume-Home.png";
+import project1 from "../assets/projects/project1.webp";
+import project2 from "../assets/projects/ResumePhoto/AI-Resume-Home.webp";
 // import project3 from "../assets/projects/project3.png";
-import project4 from "../assets/projects/bazaar.png";
-import Project5 from "../assets/projects/LocationCars/locationHome.png";
-import project6 from "../assets/projects/projectTargetGroup.png";
-import project7 from "../assets/projects/DentalBookingSystem/DentalBookingSystem.png";
+import project4 from "../assets/projects/bazaar.webp";
+import Project5 from "../assets/projects/LocationCars/locationHome.webp";
+import project6 from "../assets/projects/projectTargetGroup.webp";
+import project7 from "../assets/projects/DentalBookingSystem/DentalBookingSystem.webp";
 
-import DentalBookingSystem2 from "../assets/projects/DentalBookingSystem/DentalBookingSystem2.png";
-import DentalBookingSystem3 from "../assets/projects/DentalBookingSystem/DentalBookingSystem3.png";
-import DentalBookingSystem4 from "../assets/projects/DentalBookingSystem/DentalBookingSystem4.png";
-import DentalBookingSystem5 from "../assets/projects/DentalBookingSystem/DentalBookingSystem5.png";
-import DentalBookingSystem6 from "../assets/projects/DentalBookingSystem/DentalBookingSystem6.png";
-import DentalBookingSystem7 from "../assets/projects/DentalBookingSystem/DentalBookingSystem7.png";
-import DentalBookingSystem8 from "../assets/projects/DentalBookingSystem/DentalBookingSystem8.png";
+import DentalBookingSystem2 from "../assets/projects/DentalBookingSystem/DentalBookingSystem2.webp";
+import DentalBookingSystem3 from "../assets/projects/DentalBookingSystem/DentalBookingSystem3.webp";
+import DentalBookingSystem4 from "../assets/projects/DentalBookingSystem/DentalBookingSystem4.webp";
+import DentalBookingSystem5 from "../assets/projects/DentalBookingSystem/DentalBookingSystem5.webp";
+import DentalBookingSystem6 from "../assets/projects/DentalBookingSystem/DentalBookingSystem6.webp";
+import DentalBookingSystem7 from "../assets/projects/DentalBookingSystem/DentalBookingSystem7.webp";
+import DentalBookingSystem8 from "../assets/projects/DentalBookingSystem/DentalBookingSystem8.webp";
 
-import resume1 from "../assets/projects/ResumePhoto/AI-Resume-Home2.png";
-import resume2 from "../assets/projects/ResumePhoto/AI-Resume-Login.png";
-import resume3 from "../assets/projects/ResumePhoto/AI-Resume-Dashboard.png";
-import resume4 from "../assets/projects/ResumePhoto/AI-Resume-create-name-of-rasume.png";
-import resume5 from "../assets/projects/ResumePhoto/Reed-Woods-Info.png";
-import resume6 from "../assets/projects/ResumePhoto/education.png";
-import resume7 from "../assets/projects/ResumePhoto/lang.png";
-import resume8 from "../assets/projects/ResumePhoto/professional-Experience.png";
-import resume9 from "../assets/projects/ResumePhoto/skills.png";
-import resume10 from "../assets/projects/ResumePhoto/summary.png";
-import location1 from "../assets/projects/LocationCars/dashboardLocation.png";
-import location2 from "../assets/projects/LocationCars/filterLocationProject.png";
-import location3 from "../assets/projects/LocationCars/rentalLocation.png";
+import resume1 from "../assets/projects/ResumePhoto/AI-Resume-Home2.webp";
+import resume2 from "../assets/projects/ResumePhoto/AI-Resume-Login.webp";
+import resume3 from "../assets/projects/ResumePhoto/AI-Resume-Dashboard.webp";
+import resume4 from "../assets/projects/ResumePhoto/AI-Resume-create-name-of-rasume.webp";
+import resume5 from "../assets/projects/ResumePhoto/Reed-Woods-Info.webp";
+import resume6 from "../assets/projects/ResumePhoto/education.webp";
+import resume7 from "../assets/projects/ResumePhoto/lang.webp";
+import resume8 from "../assets/projects/ResumePhoto/professional-Experience.webp";
+import resume9 from "../assets/projects/ResumePhoto/skills.webp";
+import resume10 from "../assets/projects/ResumePhoto/summary.webp";
+import location1 from "../assets/projects/LocationCars/dashboardLocation.webp";
+import location2 from "../assets/projects/LocationCars/filterLocationProject.webp";
+import location3 from "../assets/projects/LocationCars/rentalLocation.webp";
 
 export const HERO_CONTENT = `Développeur web Junior orienté résultats, spécialisé dans la création d’applications web performantes et scalables.
 
@@ -36,15 +36,11 @@ Je suis particulièrement attentif à la structure du code, à l’optimisation 
 
 Passionné par le développement et en constante évolution, je cherche à intégrer une entreprise innovante où je pourrai contribuer concrètement, apprendre rapidement et évoluer vers un rôle de développeur Full-Stack expérimenté.`;
 
-export const ABOUT_TEXT = `
-Je suis un développeur full stack Junior, passionné par la création d’applications web modernes, efficaces et conviviales. Je travaille actuellement chez IntegralTech à Marrakech, où je participe au développement et à la maintenance de solutions ERP en environnement professionnel.
+export const ABOUT_TEXT = `Développeur React, React Native et Laravel basé à Marrakech, je travaille chez IntegralTech sur un ERP et sur des applications mobiles pour la logistique et le transport touristique.
 
-Je maîtrise des technologies telles que React.js, TypeScript, Tailwind CSS, Bootstrap, Laravel, PHP et MySQL, et je mets un point d’honneur à écrire un code propre, structuré et évolutif.
+J'interviens sur toute la chaîne : interfaces React et TypeScript, API REST Laravel, base de données MySQL et applications mobiles Expo.
 
-Mon parcours est guidé par une curiosité constante pour les technologies du web et une forte volonté d’apprendre. Mon objectif est de continuer à évoluer au sein d’équipes dynamiques, relever des défis techniques et contribuer à des projets concrets à forte valeur ajoutée.
-
-En dehors du développement, j’aime explorer de nouvelles technologies, approfondir mes connaissances et m’impliquer dans des projets open-source afin d’améliorer mes compétences et adopter les bonnes pratiques du métier.
-`;
+J'accorde une attention particulière à la structure du code, aux performances et à la maintenabilité. Mobile au Maroc, je suis ouvert aux échanges autour de projets web et mobiles.`;
 
 
 
@@ -57,27 +53,11 @@ export const EDUCATIONS = [
   {
     year: "2021 - 2022",
     role: "Baccalauréat sciences physiques",
-    School: "Abo Abas Esebti ",
+    School: "Lycée Abi Elabass Sebti",
   },
 ];
 
 export const PROJECTS = [
-  {
-    title: "Weather App",
-    image: project1,
-    url: "https://weather-app-five-rust-51.vercel.app/",
-    description:
-      "Cette application météo fournit des mises à jour météorologiques en temps réel pour n'importe quelle ville. Elle utilise l'API Fetch pour récupérer les données météorologiques d'une API externe.",
-    longDescription: `Cette application météo fournit des mises à jour météorologiques en temps réel pour n'importe quelle ville. 
-    Elle utilise l'API Fetch pour récupérer les données météorologiques d'une API externe, tandis que Redux gère la gestion 
-    d'état dans l'application. Les utilisateurs peuvent consulter des détails météorologiques clés tels que la température, 
-    l'humidité et la vitesse du vent. L'application intègre également la gestion des erreurs pour les noms de ville invalides 
-    ou les requêtes échouées, et son design réactif garantit un fonctionnement fluide sur les ordinateurs de bureau et les 
-    appareils mobiles.`,
-    technologies: ["React", "Redux", "CSS", "Weather API"],
-    github: "https://github.com/Messeddy1/weather-app",
-    galleryImages: [],
-  },
   // {
   //   title: "Portfolio",
   //   image: project3,
@@ -145,8 +125,8 @@ Ce projet met en valeur mes compétences en développement full-stack (React.js,
     image: Project5,
     url: "https://drive.google.com/file/d/1I6kpAsMuMC_633cLqGnZoC49rAhpJMm1/view?usp=sharing",
     description:
-      "Mon application De Voutuer est une plateforme moderne de location et de réservation de voitures, développée avec Laravel API pour la partie back-end et React.js pour le front-end.",
-    longDescription: `Mon application De Voutuer est une plateforme moderne de location et de réservation de voitures, développée avec Laravel API pour la partie back-end et React.js pour le front-end.
+      "Location Voiture est une plateforme moderne de location et de réservation de voitures, développée avec Laravel API pour la partie back-end et React.js pour le front-end.",
+    longDescription: `Location Voiture est une plateforme moderne de location et de réservation de voitures, développée avec Laravel API pour la partie back-end et React.js pour le front-end.
 
 L’interface utilisateur est conçue avec Tailwind CSS, ce qui offre un design élégant, réactif et moderne.
 Pour la gestion des états de l’application, j’ai utilisé Context API combiné avec Axios afin de gérer efficacement les appels API et la communication entre le client et le serveur.
@@ -210,6 +190,22 @@ Le système permet :
     tasks:
       "Développement d'un système de réservation complet avec gestion des services, employés, et rendez-vous pour un cabinet dentaire. Mise en place d'un tableau de bord pour l'administration et la gestion personnelle des employés.",
   },
+  {
+    title: "Weather App",
+    image: project1,
+    url: "https://weather-app-five-rust-51.vercel.app/",
+    description:
+      "Cette application météo fournit des mises à jour météorologiques en temps réel pour n'importe quelle ville. Elle utilise l'API Fetch pour récupérer les données météorologiques d'une API externe.",
+    longDescription: `Cette application météo fournit des mises à jour météorologiques en temps réel pour n'importe quelle ville. 
+    Elle utilise l'API Fetch pour récupérer les données météorologiques d'une API externe, tandis que Redux gère la gestion 
+    d'état dans l'application. Les utilisateurs peuvent consulter des détails météorologiques clés tels que la température, 
+    l'humidité et la vitesse du vent. L'application intègre également la gestion des erreurs pour les noms de ville invalides 
+    ou les requêtes échouées, et son design réactif garantit un fonctionnement fluide sur les ordinateurs de bureau et les 
+    appareils mobiles.`,
+    technologies: ["React", "Redux", "CSS", "Weather API"],
+    github: "https://github.com/Messeddy1/weather-app",
+    galleryImages: [],
+  },
 ];
 export const EXPERIENCE = [
   {
@@ -230,32 +226,31 @@ Automatisation de la génération de documents (vouchers, feuilles de route) en 
 
 Maintenance & Qualité Logicielle :
 Maintenance corrective et évolutive de l’ERP avec résolution de bugs complexes.
-Optimisation des performances (Eager Loading, requêtes SQL).
+Correction des lenteurs de l'ERP : gestion d'état Redux, recherche, filtres et requêtes SQL (Eager Loading).
 Application des bonnes pratiques (SOLID, Clean Code) et gestion du code avec Git.
 `,
     companyUrl: "https://integraltech.ma/",
   },
 
   {
-    year: "October 2025 - December 2025",
+    year: "Octobre 2025 - Décembre 2025",
     role: "Développeur Web Stagiaire",
     company: "IntegralTech",
-
     tasks:
-      "Participation active à des projets de développement web, y compris un projet ERP, apprentissage et maîtrise de nouvelles technologies, contribution au code côté front-end et back-end, et collaboration au sein d'une équipe professionnelle.",
+      "Participation au développement de l'ERP, côté front-end et back-end. Stage suivi d'une embauche.",
     companyUrl: "https://integraltech.ma/",
   },
   {
-    year: "Freelance",
+    year: "Janvier 2025 - Juillet 2025",
     role: "Développeur Laravel Freelance",
     company: "Indépendant",
     tasks:
-      "Réalisation de plusieurs projets en freelance avec Laravel, incluant le développement, l’optimisation et le déploiement d’applications web adaptées aux besoins des clients.",
+      "Deux clients, avec Laravel, PHP et WordPress : évolution et finalisation de projets existants, landing pages, et une bibliothèque en ligne pour un avocat.",
     companyUrl: "#",
   },
 
   {
-    year: "August 2025",
+    year: "Août 2025 - Septembre 2025",
     role: "Stage PFE",
     company: "Webcinq",
     tasks:

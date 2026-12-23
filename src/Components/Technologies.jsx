@@ -1,18 +1,13 @@
-import * as RiIcons from "react-icons/ri";
-import * as SiIcons from "react-icons/si";
-import * as TbIcons from "react-icons/tb";
+import { RiReactjsLine } from "react-icons/ri";
+import { SiBootstrap, SiExpo, SiFirebase, SiLaravel, SiMysql, SiTailwindcss, SiTypescript } from "react-icons/si";
+import { TbBrandPhp, TbBrandReactNative } from "react-icons/tb";
 import { motion } from "framer-motion";
 import { TECHNOLOGIES } from "../constants";
 
-const getIconComponent = (iconName) => {
-  if (iconName.startsWith("Ri")) return RiIcons[iconName];
-  if (iconName.startsWith("Si")) return SiIcons[iconName];
-  if (iconName.startsWith("Tb")) return TbIcons[iconName];
-  return null;
-};
+const ICONS = { RiReactjsLine, SiBootstrap, SiExpo, SiFirebase, SiLaravel, SiMysql, SiTailwindcss, SiTypescript, TbBrandPhp, TbBrandReactNative };
 
 const TechCard = ({ tech, index }) => {
-  const Icon = getIconComponent(tech.icon);
+  const Icon = ICONS[tech.icon];
 
   return (
     <motion.div
@@ -92,7 +87,7 @@ const Technologies = () => {
           className="font-orbitron text-xs tracking-widest uppercase mb-3"
           style={{ color: "#ff2d78", letterSpacing: "0.35em" }}
         >
-          ◈ 02 · スキル
+          ◈ 05 · Compétences
         </p>
         <h2
           className="font-anime font-bold"

@@ -17,7 +17,7 @@ const Education = () => {
           className="font-orbitron text-xs tracking-widest uppercase mb-3"
           style={{ color: "#ffd700", letterSpacing: "0.35em" }}
         >
-          ◈ 03 · 教育
+          ◈ 07 · Formation
         </p>
         <h2
           className="font-anime font-bold"

@@ -7,9 +7,9 @@ import { SiReact, SiLaravel } from "react-icons/si";
 import { TbBrandReactNative } from "react-icons/tb";
 
 const ROLES = [
-  "Full Stack Developer",
-  "React Native Dev",
-  "Laravel API Expert",
+  "Développeur Full Stack",
+  "Développeur React Native",
+  "Développeur Laravel API",
   // "ERP Engineer",
 ];
 
@@ -111,7 +111,7 @@ const Hero = () => {
                   animation: "pulse 2s ease-in-out infinite",
                 }}
               />
-              Currently @ IntegralTech · Marrakech
+              Actuellement chez IntegralTech · Marrakech
             </span>
           </motion.div>
 
@@ -125,7 +125,7 @@ const Hero = () => {
               className="font-anime text-sm tracking-widest uppercase mb-3"
               style={{ color: "rgba(255,255,255,0.4)", letterSpacing: "0.25em" }}
             >
-              ✦ Hello, I&apos;m
+              ✦ Bonjour, je suis
             </p>
             <h1
               className="font-anime font-bold mb-3"
@@ -165,10 +165,10 @@ const Hero = () => {
               lineHeight: 1.7,
             }}
           >
-            Développeur Full Stack passionné chez{" "}
+            Développeur React, React Native et Laravel chez{" "}
             <span style={{ color: "#ffd700", fontWeight: 600 }}>IntegralTech</span>.
-            Spécialisé en React, React Native, TypeScript & Laravel API.
-            Je construis des systèmes ERP performants et des apps mobiles cross-platform.
+            Je travaille sur un ERP et j&apos;ai développé seul une application mobile
+            utilisée par plus de 50 chauffeurs.
           </motion.p>
 
           {/* Tech mini badges */}
@@ -329,7 +329,7 @@ const Hero = () => {
         style={{ color: "rgba(255,255,255,0.3)" }}
       >
         <span className="text-xs font-anime tracking-widest uppercase" style={{ letterSpacing: "0.2em", fontSize: "0.65rem" }}>
-          Scroll
+          Défiler
         </span>
         <motion.div
           animate={{ y: [0, 6, 0] }}

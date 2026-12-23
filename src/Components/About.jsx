@@ -17,7 +17,7 @@ const About = () => {
           className="font-orbitron text-xs tracking-widest uppercase mb-3"
           style={{ color: "#00f5ff", letterSpacing: "0.35em" }}
         >
-          ◈ 01 · アバウト
+          ◈ 06 · Profil
         </p>
         <h2
           className="font-anime font-bold"
@@ -150,9 +150,9 @@ const About = () => {
               style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}
             >
               {[
-                { val: `${new Date().getFullYear() - 2025}+`, label: "Years Exp." },
-                { val: "10+", label: "Projects" },
-                { val: "ERP", label: "Specialist" },
+                { val: "1+", label: "An d'expérience" },
+                { val: "10+", label: "Projets" },
+                { val: "ERP", label: "& logistique" },
               ].map(({ val, label }) => (
                 <div key={label} className="text-center">
                   <div

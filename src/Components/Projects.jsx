@@ -25,7 +25,7 @@ const Projects = () => {
           className="font-orbitron text-xs tracking-widest uppercase mb-3"
           style={{ color: "#00f5ff", letterSpacing: "0.35em" }}
         >
-          ◈ 05 · プロジェクト
+          ◈ 03 · Projets
         </p>
         <h2
           className="font-anime font-bold"
