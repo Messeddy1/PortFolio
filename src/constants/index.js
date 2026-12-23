@@ -105,7 +105,7 @@ L’application est construite avec React.js pour le front-end, intégrée avec 
 L’outil offre à l’utilisateur la possibilité de créer un CV professionnel en quelques clics, d’obtenir des suggestions de contenu optimisées par IA, et de télécharger ou partager facilement son CV au format souhaité.
 
 Ce projet met en valeur mes compétences en développement full-stack (React.js, API, Strapi), en intégration de solutions d’authentification modernes (Clerk), et en exploitation de l’IA pour améliorer l’expérience utilisateur.`,
-    technologies: ["React.js", "Clerk", "Strapi", "TailwindCSS", "OpenAI API"],
+    technologies: ["React.js", "Clerk", "Strapi", "TailwindCSS", "Gemini API"],
     github: "https://github.com/Messeddy1/resume_ai",
     galleryImages: [
       resume1,
